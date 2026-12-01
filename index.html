@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J.A. Contabilidade | Inteligência para seus negócios</title>
+<meta name="description" content="J.A. Contabilidade. Soluções contábeis, fiscais e empresariais para empresas que buscam organização e crescimento.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --azul: #183a68;
+    --dourado: #c9b18b;
+    --escuro: #102944;
+    --claro: #f5f4f1;
+    --texto: #26364a;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--texto);
+    background: #fff;
+    overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+
+button, a { -webkit-tap-highlight-color: transparent; }
+
+.topline {
+    height: 5px;
+    background: var(--dourado);
+}
+
+header {
+    height: 88px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    position: relative;
+    z-index: 20;
+}
+
+.logo {
+    font-family: 'Manrope', sans-serif;
+    color: var(--azul);
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1;
+}
+
+.logo span {
+    color: var(--dourado);
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-top: 7px;
+    color: #6d7784;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+nav a {
+    font-size: 13px;
+    font-weight: 600;
+    color: #34465a;
+    transition: .3s;
+}
+
+nav a:hover { color: var(--dourado); }
+
+.nav-button {
+    background: var(--azul);
+    color: #fff;
+    padding: 14px 21px;
+    border-radius: 3px;
+}
+
+.nav-button:hover {
+    background: var(--escuro);
+    color: #fff;
+}
+
+.menu-toggle {
+    display: none;
+    border: 0;
+    background: none;
+    font-size: 27px;
+    color: var(--azul);
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 690px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: var(--escuro);
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(10,29,51,.97) 0%, rgba(16,41,68,.88) 42%, rgba(16,41,68,.20) 100%),
+        url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2000&q=90') center 42% / cover no-repeat;
+    transform: scale(1.03);
+    animation: heroZoom 12s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom {
+    from { transform: scale(1.03); }
+    to { transform: scale(1.10); }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1380px;
+    margin: auto;
+    padding: 100px 7%;
+    color: #fff;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--dourado);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.hero-label::before {
+    content: "";
+    width: 34px;
+    height: 2px;
+    background: var(--dourado);
+}
+
+.hero h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(43px, 6.2vw, 78px);
+    line-height: 1.06;
+    letter-spacing: -3.5px;
+    max-width: 760px;
+    font-weight: 800;
+}
+
+.hero h1 em {
+    color: var(--dourado);
+    font-style: normal;
+}
+
+.hero-description {
+    max-width: 510px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: rgba(255,255,255,.78);
+    margin-top: 28px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 38px;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--dourado);
+    color: var(--escuro);
+    padding: 17px 25px;
+    font-size: 13px;
+    font-weight: 800;
+    border-radius: 3px;
+    transition: .3s;
+}
+
+.btn-primary:hover {
+    background: #dfc9a5;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,.5);
+    color: #fff;
+    padding: 17px 25px;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 3px;
+    transition: .3s;
+}
+
+.btn-outline:hover {
+    background: #fff;
+    color: var(--azul);
+}
+
+.hero-bottom {
+    position: absolute;
+    z-index: 3;
+    bottom: 0;
+    right: 7%;
+    width: 330px;
+    background: var(--dourado);
+    color: var(--escuro);
+    padding: 24px 30px;
+}
+
+.hero-bottom strong {
+    display: block;
+    font-family: 'Manrope', sans-serif;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.hero-bottom span {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* FAIXA */
+
+.business-strip {
+    background: var(--azul);
+    color: #fff;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 29px 7%;
+}
+
+.strip-item {
+    padding: 8px 20px;
+    border-right: 1px solid rgba(255,255,255,.18);
+}
+
+.strip-item:first-child { padding-left: 0; }
+.strip-item:last-child { border: 0; }
+
+.strip-item strong {
+    display: block;
+    color: var(--dourado);
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.strip-item span {
+    font-size: 12px;
+    color: rgba(255,255,255,.72);
+}
+
+/* INTRO */
+
+.intro {
+    padding: 115px 7%;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 9%;
+    align-items: center;
+    max-width: 1500px;
+    margin: auto;
+}
+
+.section-tag {
+    color: #a58a61;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.intro h2, .section-heading h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--azul);
+    font-size: clamp(31px, 4vw, 48px);
+    line-height: 1.17;
+    letter-spacing: -1.8px;
+}
+
+.intro p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #687587;
+    margin-top: 24px;
+}
+
+.intro-visual {
+    position: relative;
+    min-height: 430px;
+}
+
+.intro-visual img {
+    width: 85%;
+    height: 410px;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+}
+
+.intro-visual::before {
+    content: "";
+    position: absolute;
+    width: 43%;
+    height: 65%;
+    background: var(--dourado);
+    left: 0;
+    bottom: -20px;
+    z-index: -1;
+}
+
+.visual-note {
+    position: absolute;
+    left: 0;
+    bottom: 25px;
+    background: var(--azul);
+    color: #fff;
+    padding: 23px 25px;
+    width: 205px;
+}
+
+.visual-note strong {
+    font-family: 'Manrope', sans-serif;
+    color: var(--dourado);
+    font-size: 17px;
+    display: block;
+    margin-bottom: 7px;
+}
+
+.visual-note span {
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* SERVIÇOS */
+
+.services {
+    background: var(--claro);
+    padding: 105px 7%;
+}
+
+.section-heading {
+    max-width: 720px;
+    margin-bottom: 55px;
+}
+
+.section-heading p {
+    color: #6c7887;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 1380px;
+    margin: auto;
+}
+
+.service-card {
+    background: #fff;
+    padding: 37px 32px;
+    min-height: 235px;
+    border-bottom: 3px solid transparent;
+    transition: .35s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--dourado);
+    box-shadow: 0 15px 35px rgba(24,58,104,.08);
+}
+
+.service-number {
+    font-family: 'Manrope', sans-serif;
+    color: var(--dourado);
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.service-card h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--azul);
+    font-size: 20px;
+    margin: 24px 0 12px;
+}
+
+.service-card p {
+    color: #738091;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* EMPRESAS */
+
+.business-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 530px;
+    background: var(--escuro);
+}
+
+.business-photo {
+    min-height: 530px;
+    background: url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=85') center / cover no-repeat;
+}
+
+.business-content {
+    padding: 85px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.business-content .section-tag { color: var(--dourado); }
+
+.business-content h2 {
+    color: #fff;
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(32px, 4vw, 47px);
+    line-height: 1.15;
+    letter-spacing: -1.8px;
+}
+
+.business-content p {
+    color: rgba(255,255,255,.7);
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 23px 0 30px;
+    max-width: 470px;
+}
+
+/* PROCESSO */
+
+.process {
+    padding: 105px 7%;
+    max-width: 1500px;
+    margin: auto;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 55px;
+}
+
+.process-item {
+    border-top: 1px solid #d9dfe5;
+    padding-top: 25px;
+}
+
+.process-item span {
+    color: #b59a6e;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.process-item h3 {
+    color: var(--azul);
+    font-family: 'Manrope', sans-serif;
+    font-size: 21px;
+    margin: 20px 0 12px;
+}
+
+.process-item p {
+    color: #748091;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* INSTAGRAM */
+
+.social-section {
+    background: #f1eee8;
+    padding: 95px 7%;
+    position: relative;
+    overflow: hidden;
+}
+
+.social-inner {
+    max-width: 1380px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8%;
+    align-items: center;
+}
+
+.social-copy .section-tag { margin-bottom: 18px; }
+
+.social-copy h2 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--azul);
+    font-size: clamp(34px, 4.5vw, 54px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.social-copy h2 span { color: #b39669; }
+
+.social-copy p {
+    color: #687587;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 470px;
+    margin: 22px 0 30px;
+}
+
+.instagram-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    background: var(--azul);
+    color: #fff;
+    padding: 16px 22px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.instagram-button:hover {
+    background: var(--escuro);
+    transform: translateY(-3px);
+}
+
+.instagram-button svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: var(--dourado);
+    stroke-width: 1.8;
+}
+
+.social-collage {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+    transform: rotate(2deg);
+}
+
+.social-tile {
+    height: 205px;
+    overflow: hidden;
+    position: relative;
+    background: var(--azul);
+}
+
+.social-tile:nth-child(2) { margin-top: 35px; }
+.social-tile:nth-child(3) { margin-top: -35px; }
+
+.social-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s;
+}
+
+.social-tile:hover img { transform: scale(1.08); }
+
+.social-tile::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(16,41,68,.35), transparent 55%);
+}
+
+/* CONTATO */
+
+.contact {
+    background: var(--azul);
+    padding: 85px 7%;
+    color: #fff;
+}
+
+.contact-inner {
+    max-width: 1380px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.contact h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: clamp(30px, 4vw, 43px);
+    letter-spacing: -1.5px;
+}
+
+.contact p {
+    color: rgba(255,255,255,.7);
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.contact .btn-primary { white-space: nowrap; }
+
+/* FOOTER */
+
+footer {
+    background: #0c223b;
+    padding: 45px 7%;
+    color: #fff;
+}
+
+.footer-inner {
+    max-width: 1380px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.footer-brand .logo { color: #fff; }
+.footer-brand .logo small { color: rgba(255,255,255,.55); }
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.footer-social a {
+    color: rgba(255,255,255,.8);
+    font-size: 13px;
+    transition: .3s;
+}
+
+.footer-social a:hover { color: var(--dourado); }
+
+.footer-copy {
+    color: rgba(255,255,255,.45);
+    font-size: 11px;
+    margin-top: 35px;
+    border-top: 1px solid rgba(255,255,255,.12);
+    padding-top: 22px;
+}
+
+/* ANIMAÇÕES */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+    header { padding: 0 5%; }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 88px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 25px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+        box-shadow: 0 15px 25px rgba(0,0,0,.08);
+    }
+
+    nav.active { display: flex; }
+    .menu-toggle { display: block; }
+
+    .hero { min-height: 680px; }
+    .hero-content { padding: 85px 7%; }
+    .hero-bottom { right: 5%; width: 290px; }
+
+    .business-strip { grid-template-columns: 1fr 1fr; gap: 18px; }
+    .strip-item:nth-child(2) { border: 0; }
+    .strip-item:nth-child(3) { padding-left: 0; }
+
+    .intro { grid-template-columns: 1fr; gap: 55px; }
+    .intro-visual { max-width: 600px; width: 100%; }
+
+    .service-grid { grid-template-columns: 1fr 1fr; }
+
+    .business-section { grid-template-columns: 1fr; }
+    .business-photo { min-height: 370px; }
+    .business-content { padding: 70px 7%; }
+
+    .social-inner { grid-template-columns: 1fr; gap: 55px; }
+    .social-collage { max-width: 600px; width: 100%; }
+}
+
+@media (max-width: 600px) {
+    header { height: 76px; }
+    nav { top: 76px; }
+
+    .logo { font-size: 22px; }
+
+    .hero { min-height: 720px; }
+    .hero-image {
+        background:
+            linear-gradient(90deg, rgba(10,29,51,.94), rgba(16,41,68,.62)),
+            url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85') center / cover no-repeat;
+    }
+
+    .hero-content { padding: 70px 6%; }
+    .hero h1 { font-size: 43px; letter-spacing: -2px; }
+    .hero-description { font-size: 14px; }
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .hero-actions a { text-align: center; }
+    .hero-bottom { width: 78%; right: 0; padding: 18px 20px; }
+
+    .business-strip { padding: 25px 6%; }
+    .strip-item { padding: 8px 10px; }
+    .strip-item strong { font-size: 12px; }
+    .strip-item span { font-size: 10px; }
+
+    .intro, .services, .process { padding: 75px 6%; }
+    .intro-visual { min-height: 340px; }
+    .intro-visual img { height: 320px; width: 88%; }
+    .visual-note { padding: 16px; width: 175px; bottom: 10px; }
+
+    .service-grid { grid-template-columns: 1fr; gap: 12px; }
+    .service-card { min-height: auto; padding: 28px; }
+
+    .business-photo { min-height: 290px; }
+    .business-content { padding: 65px 6%; }
+
+    .process-grid { grid-template-columns: 1fr; gap: 28px; }
+
+    .social-section { padding: 75px 6%; }
+    .social-collage { gap: 9px; }
+    .social-tile { height: 145px; }
+    .social-tile:nth-child(2) { margin-top: 22px; }
+    .social-tile:nth-child(3) { margin-top: -22px; }
+
+    .contact { padding: 65px 6%; }
+    .contact-inner { align-items: flex-start; flex-direction: column; }
+
+    .footer-inner { align-items: flex-start; flex-direction: column; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topline"></div>
+
+<header>
+    <a href="#" class="logo">
+        J.A.<span>CONTABILIDADE</span>
+        <small>GESTÃO ESTRATÉGICA EMPRESARIAL</small>
+    </a>
+
+    <button class="menu-toggle" aria-label="Abrir menu" onclick="document.querySelector('nav').classList.toggle('active')">☰</button>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">A J.A.</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#processo">Atuação</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#contato" class="nav-button">Fale com um contador</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+    <div class="hero-image"></div>
+
+    <div class="hero-content">
+        <div class="hero-label">J.A. Contabilidade | Soluções empresariais</div>
+
+        <h1>
+            Sua empresa tem planos.
+            <em>A contabilidade precisa acompanhar.</em>
+        </h1>
+
+        <p class="hero-description">
+            Gestão contábil para empresários que precisam de clareza nos números, organização nas obrigações e segurança para conduzir seus negócios.
+        </p>
+
+        <div class="hero-actions">
+            <a href="#contato" class="btn-primary">Converse com a J.A. Contabilidade →</a>
+            <a href="#servicos" class="btn-outline">Conheça nossas soluções</a>
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <strong>Contabilidade além dos números.</strong>
+        <span>Informação e suporte para decisões que movimentam empresas.</span>
+    </div>
+</section>
+
+<section class="business-strip">
+    <div class="strip-item">
+        <strong>CONTÁBIL</strong>
+        <span>Informações para a gestão</span>
+    </div>
+    <div class="strip-item">
+        <strong>FISCAL</strong>
+        <span>Obrigações e conformidade</span>
+    </div>
+    <div class="strip-item">
+        <strong>DEPARTAMENTO PESSOAL</strong>
+        <span>Rotinas trabalhistas</span>
+    </div>
+    <div class="strip-item">
+        <strong>SOCIETÁRIO</strong>
+        <span>Estrutura empresarial</span>
+    </div>
+</section>
+
+<section class="intro" id="sobre">
+    <div class="intro-copy reveal">
+        <div class="section-tag">J.A. Contabilidade</div>
+        <h2>Uma visão mais completa da gestão da sua empresa.</h2>
+        <p>
+            A rotina empresarial exige decisões constantes. Por isso, a contabilidade precisa ir além do cumprimento de prazos: deve oferecer informações organizadas, acompanhamento das obrigações e suporte para a gestão.
+        </p>
+        <p>
+            A J.A. Contabilidade trabalha para aproximar os números da realidade do negócio, contribuindo para uma administração mais consciente e estruturada.
+        </p>
+    </div>
+
+    <div class="intro-visual reveal">
+        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1100&q=85" alt="Empresários em reunião de negócios">
+        <div class="visual-note">
+            <strong>Visão empresarial</strong>
+            <span>Contabilidade conectada à rotina e às decisões do negócio.</span>
+        </div>
+    </div>
+</section>
+
+<section class="services" id="servicos">
+    <div class="section-heading reveal">
+        <div class="section-tag">Nossas soluções</div>
+        <h2>Estrutura contábil para diferentes áreas da sua empresa.</h2>
+        <p>Serviços que acompanham as principais demandas administrativas, fiscais e financeiras do ambiente empresarial.</p>
+    </div>
+
+    <div class="service-grid">
+        <article class="service-card reveal">
+            <span class="service-number">01 / CONTÁBIL</span>
+            <h3>Contabilidade</h3>
+            <p>Registros, demonstrações e informações contábeis para acompanhar a situação da empresa.</p>
+        </article>
+
+        <article class="service-card reveal">
+            <span class="service-number">02 / FISCAL</span>
+            <h3>Fiscal e tributário</h3>
+            <p>Apuração de tributos, declarações e acompanhamento das obrigações fiscais.</p>
+        </article>
+
+        <article class="service-card reveal">
+            <span class="service-number">03 / PESSOAL</span>
+            <h3>Departamento pessoal</h3>
+            <p>Folha de pagamento, admissões, rescisões e rotinas trabalhistas.</p>
+        </article>
+
+        <article class="service-card reveal">
+            <span class="service-number">04 / SOCIETÁRIO</span>
+            <h3>Societário</h3>
+            <p>Abertura, alteração e regularização de empresas e seus registros.</p>
+        </article>
+
+        <article class="service-card reveal">
+            <span class="service-number">05 / GESTÃO</span>
+            <h3>Assessoria empresarial</h3>
+            <p>Acompanhamento das demandas contábeis e administrativas do negócio.</p>
+        </article>
+
+        <article class="service-card reveal">
+            <span class="service-number">06 / PLANEJAMENTO</span>
+            <h3>Planejamento tributário</h3>
+            <p>Análise do enquadramento e das possibilidades tributárias aplicáveis à empresa.</p>
+        </article>
+    </div>
+</section>
+
+<section class="business-section">
+    <div class="business-photo"></div>
+
+    <div class="business-content reveal">
+        <div class="section-tag">Para quem empreende</div>
+        <h2>O seu negócio precisa de números que façam sentido.</h2>
+        <p>
+            Entender os resultados, acompanhar as obrigações e manter a empresa organizada faz parte de uma gestão consistente. A contabilidade deve estar conectada a essas necessidades.
+        </p>
+        <a href="#contato" class="btn-primary">Vamos conversar →</a>
+    </div>
+</section>
+
+<section class="process" id="processo">
+    <div class="section-heading reveal">
+        <div class="section-tag">Nossa atuação</div>
+        <h2>Informação organizada. Rotinas acompanhadas. Gestão mais clara.</h2>
+    </div>
+
+    <div class="process-grid">
+        <div class="process-item reveal">
+            <span>01 — ORGANIZAÇÃO</span>
+            <h3>Rotinas em dia</h3>
+            <p>Acompanhamento das demandas contábeis, fiscais e trabalhistas da empresa.</p>
+        </div>
+
+        <div class="process-item reveal">
+            <span>02 — ACOMPANHAMENTO</span>
+            <h3>Informações acessíveis</h3>
+            <p>Dados e obrigações organizados para facilitar o acompanhamento empresarial.</p>
+        </div>
+
+        <div class="process-item reveal">
+            <span>03 — ORIENTAÇÃO</span>
+            <h3>Suporte à gestão</h3>
+            <p>Orientações contábeis para apoiar decisões e necessidades do negócio.</p>
+        </div>
+    </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="social-section" id="instagram">
+    <div class="social-inner">
+        <div class="social-copy reveal">
+            <div class="section-tag">J.A. também nas redes</div>
+            <h2>Informação empresarial que acompanha <span>o seu dia.</span></h2>
+            <p>
+                Acompanhe nosso perfil para ficar por dentro de assuntos contábeis, atualizações fiscais, mudanças na legislação e conteúdos importantes para a rotina da sua empresa.
+            </p>
+
+            <!-- SUBSTITUA O LINK ABAIXO PELO INSTAGRAM OFICIAL DA J.A. -->
+            <a href="https://www.instagram.com/SEU_PERFIL_AQUI/" target="_blank" rel="noopener noreferrer" class="instagram-button">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <circle cx="18" cy="6" r="1" fill="#c9b18b" stroke="none"></circle>
+                </svg>
+                Acompanhe a J.A. no Instagram
+            </a>
+        </div>
+
+        <div class="social-collage reveal">
+            <div class="social-tile">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=600&q=85" alt="Equipe profissional em ambiente corporativo">
+            </div>
+            <div class="social-tile">
+                <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=600&q=85" alt="Profissionais em reunião empresarial">
+            </div>
+            <div class="social-tile">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=600&q=85" alt="Empresários trabalhando juntos">
+            </div>
+            <div class="social-tile">
+                <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=600&q=85" alt="Ambiente profissional de trabalho">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contato">
+    <div class="contact-inner">
+        <div>
+            <h2>Vamos falar sobre a sua empresa?</h2>
+            <p>Entre em contato com a J.A. Contabilidade e apresente suas necessidades.</p>
+        </div>
+
+        <!-- SUBSTITUA PELO WHATSAPP OFICIAL -->
+        <a href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            Iniciar conversa →
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <a href="#" class="logo">
+                J.A.<span>CONTABILIDADE</span>
+                <small>GESTÃO ESTRATÉGICA EMPRESARIAL</small>
+            </a>
+        </div>
+
+        <div class="footer-social">
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <!-- SUBSTITUA PELO INSTAGRAM OFICIAL -->
+            <a href="https://www.instagram.com/SEU_PERFIL_AQUI/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+        </div>
+    </div>
+
+    <div class="footer-copy">
+        © 2026 J.A. Contabilidade. Todos os direitos reservados.
+    </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(element => {
+    observer.observe(element);
+});
+
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.querySelector('nav').classList.remove('active');
+    });
+});
+</script>
+
+</body>
+</html>
